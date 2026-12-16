@@ -1,0 +1,10 @@
+project: savantenvs/hiredis-py
+target: reader-decode
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/reader-decode/testsuite
+cmds:
+  - cmd: /mayhem/reader_decode
+    libfuzzer: true
+    timeout: 5

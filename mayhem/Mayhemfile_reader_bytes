@@ -1,0 +1,10 @@
+project: savantenvs/hiredis-py
+target: reader-bytes
+duration: 1200
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/reader-bytes/testsuite
+cmds:
+  - cmd: /mayhem/reader_bytes
+    libfuzzer: true
+    timeout: 5
